@@ -1,0 +1,14 @@
+{
+  "name": "safeai-operations-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local, dependency-free dashboard for the SafeAI service usage assignment.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "check": "node --check src/data.js && node --check src/server.js && node --check public/app.js && node --check public/view.js"
+  },
+  "license": "UNLICENSED"
+}
