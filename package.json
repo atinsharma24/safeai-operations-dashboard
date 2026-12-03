@@ -4,11 +4,13 @@
   "private": true,
   "type": "module",
   "description": "A local, dependency-free dashboard for the SafeAI service usage assignment.",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "start": "node src/server.js",
     "test": "node --test",
-    "check": "node --check src/data.js && node --check src/server.js && node --check public/app.js && node --check public/view.js"
+    "check": "node --check src/data.js && node --check src/server.js && node --check public/app.js && node --check public/view.js && node --check api/dashboard.js"
   },
   "license": "UNLICENSED"
 }
